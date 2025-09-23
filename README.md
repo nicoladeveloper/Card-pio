@@ -1,18 +1,20 @@
-#Cardápio
-PROJETO HTML | CSS - CARDÁPIO
-
-
+<h1> PROJETO HTML | CSS - CARDÁPIO
+</h1>
+HABILIDADES USADAS: <br>
+HTML SEMÂNTICO + CSS <br>
+HTML - Semântica <br>
+Mudanças do HTML 5 <br>
+Acessibilidade <br>
+Web Scraping  <br>
+Main, Header e Footer <br>
+Aside, Section e Nav  <br>
+Article, Blockquote e Q  <br>
+Figure, Figcaption e Picture <br>
+Resenha - SEO <br>
 
 #
 
-HABILIDADES USADAS:
-HTML SEMÂNTICO + CSS
-HTML - Semântica
-Mudanças do HTML 5
-Acessibilidade
-Web Scraping
-Main, Header e Footer
-Aside, Section e Nav
-Article, Blockquote e Q
-Figure, Figcaption e Picture
-Resenha - SEO
+<img width="552" height="757" alt="Image" src="https://github.com/user-attachments/assets/a89acb62-e782-47a5-8a1a-fac67ce27d90" />
+
+
+
