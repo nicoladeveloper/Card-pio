@@ -14,7 +14,7 @@
 
 ---
 
-## 📸 Preview do Projeto
+## Preview do Projeto
 
 <div align="center">
   <img width="400" alt="Cardápio - Desktop View" src="https://github.com/user-attachments/assets/a89acb62-e782-47a5-8a1a-fac67ce27d90" />
